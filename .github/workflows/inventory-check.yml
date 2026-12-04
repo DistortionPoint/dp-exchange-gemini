@@ -19,7 +19,7 @@ jobs:
   inventory:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       # No setup-beam: this is curl, awk and comm. It reads no Elixir and compiles nothing.
       - run: bash script/check_endpoint_inventory.sh
